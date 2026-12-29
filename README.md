@@ -2,36 +2,34 @@
 
 [Four-page proof](threshold.pdf) · [Statement from graph distances](Verify.lean) · [Main theorems](StarThreshold.lean) · [Typst source](threshold.typ)
 
-At what exponent does the star cease to be the unique minimizer among trees on $n$ vertices?
+At what exponent does the star cease to be the unique minimizer among trees on *n* vertices?
 This Lean 4 project determines the second-order term of that threshold.
 
 For each unordered pair of distinct vertices, count how many vertices are strictly closer to each endpoint. Ignore ties.
-Let $\Delta$ be the absolute difference between those counts. The general Trinajstić index sums $\Delta^p$ over all pairs.
-The star's index is $(n-1)(n-2)^p$.
+Let Δ be the absolute difference between those counts. For *p* > 0, the general Trinajstić index sums Δᵖ over all pairs.
+The star's index is (*n* − 1)(*n* − 2)ᵖ.
 
-For $n\ge4$, let $\alpha_n$ be the infimum of positive exponents at which some non-star tree ties or beats the star.
+For *n* ≥ 4, let αₙ be the infimum of positive exponents at which some non-star tree ties or beats the star.
 
-**Theorem.**
+> **Theorem.** As *n* → ∞, the difference between the squared threshold and log₂ *n* approaches log₂ *e*.
+>
+> **αₙ² − log₂ *n* → log₂ *e* ≈ 1.442695**
 
-$$
-\lim_{n\to\infty}(\alpha_n^2-\log_2 n)=\log_2 e.
-$$
-
-Equivalently, $\sqrt{\log_2 n}\,(\alpha_n-\sqrt{\log_2 n})\to(\log_2 e)/2$.
+Equivalently, writing *L* = log₂ *n*, we have √*L* · (αₙ − √*L*) → (log₂ *e*) / 2.
 The result does not determine every finite threshold or classify all minimizing trees.
 
 **Status:** Lean-checked research draft. No human peer review or claim of established priority. See [research provenance](#research-provenance).
 
 ## Why the constant appears
 
-Test $p=\sqrt{\log_2 n+c}$ and write $q=2^{-p}$. Then $n q^p=2^{-c}$.
+Test the exponent *p* = √(log₂ *n* + *c*) and set *q* = 2⁻ᵖ. Then *n* · *q*ᵖ = 2⁻ᶜ.
 If a non-star competes, one branch at a centroid must contribute no more than its size to the normalized sum.
 Pairs at distances one and two force many vertices in that branch to have large subtrees.
 Almost all of them lie on one path. Longer pairs along that path impose a second cost.
 
-Weighted AM–GM eliminates the unknown path length. The factor $(1+1/p)^p$ tends to $e$, forcing $1\ge e\,2^{-c}$.
-For the reverse bound, take a path with about $nq(1+1/p)$ vertices and attach equally many leaves at its two ends.
-This tree beats the star for every fixed $c>\log_2 e$ and every sufficiently large $n$.
+Weighted AM–GM eliminates the unknown path length. The factor (1 + 1/*p*)ᵖ tends to *e*, forcing 1 ≥ *e* · 2⁻ᶜ.
+For the reverse bound, take a path with about *nq*(1 + 1/*p*) vertices and attach equally many leaves at its two ends.
+This tree beats the star for every fixed *c* > log₂ *e* and every sufficiently large *n*.
 
 ## Verify the proof
 
@@ -83,7 +81,7 @@ The agents also searched for prior work and reviewed the argument. Their review 
 Search date: 29 December 2026. The second-order question refines a growth problem. The original paper did not pose it as a named conjecture.
 
 - [Wang, Lin and Zhang, *General Trinajstić Index*](https://hrcak.srce.hr/file/433082), journal article, online 15 April 2023. The authors introduce the power index and treat double brooms in Theorem 3.2. The Lean proof derives the relevant counts from distances.
-- [Pacheco, Ponciano and Dantas, arXiv:2612.29822v1](https://arxiv.org/pdf/2612.29822#page=19), preprint, 18 December 2026. Theorem 14 proves the transition. Proposition 15 bounds the limit superior of $\alpha_n/\sqrt{\log_2 n}$ by one. Page 19 lists “establishing their asymptotic order of growth” as further research.
+- [Pacheco, Ponciano and Dantas, arXiv:2612.29822v1](https://arxiv.org/pdf/2612.29822#page=19), preprint, 18 December 2026. Theorem 14 proves the transition. Proposition 15 bounds the limit superior of αₙ / √(log₂ *n*) by one. Page 19 lists “establishing their asymptotic order of growth” as further research.
 - [Proof Ledger, commit `0029c5b`](https://github.com/vinnor/proof-ledger/blob/0029c5bf40b4a8aa8173ca780ddec0119fb81878/conjectures/pacheco-ponciano-dantas-tree-critical-exponent/paper.tex), public manuscript, 21 December 2026. It gives the leading ratio limit of one. It concludes: “It determines neither exact finite thresholds nor a next-order term nor the shapes of minimizers at or above the crossing.” The leading term is therefore prior work.
 - [LyLyTM, `trinajstic-lab`](https://github.com/LyLyTM/trinajstic-lab/blob/b6e4f5de41891b1de575fee0ff3dfabd4ef26bd9/README.md), numerical repository, 21 December 2026. It reports an “exhaustive unlabeled census to n=16” and numerical thresholds, not a proof of a second-order limit.
 - [MathWorld](https://mathworld.wolfram.com/TrinajsticIndex.html), reference entry, accessed 29 December 2026. It reports that the ratio's supremum limit “is at most 1” and cites the original preprint.
