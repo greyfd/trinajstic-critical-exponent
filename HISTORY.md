@@ -11,7 +11,7 @@ Their Proposition 15 gives an upper bound on the leading term.
 The first saved argument already contained the correction **αₙ² − log₂ n → log₂ e**.
 During the literature search, a DeepSeek agent found an earlier [Proof Ledger manuscript](https://github.com/vinnor/proof-ledger/blob/0029c5bf40b4a8aa8173ca780ddec0119fb81878/conjectures/pacheco-ponciano-dantas-tree-critical-exponent/paper.tex) dated 21 December.
 It gives the leading term, αₙ / √(log₂ n) → 1, and explicitly leaves the next term undetermined.
-The revised draft credits that result and focuses on the correction. See [prior work and search limits](README.md#prior-work-and-scope-of-the-search).
+The revised draft credits that result and focuses on the correction. See [prior work and search limits](PRIOR_WORK.md).
 
 ## Before the first public proof commit
 
