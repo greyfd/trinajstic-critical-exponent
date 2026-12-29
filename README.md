@@ -1,6 +1,6 @@
 # The critical exponent of the general Trinajstić index
 
-[Four-page proof](threshold.pdf) · [Statement from graph distances](Verify.lean) · [Main theorems](StarThreshold.lean) · [Typst source](threshold.typ)
+[Five-page proof (PDF)](threshold.pdf) · [Statement from graph distances](Verify.lean) · [Main theorems](StarThreshold.lean) · [Typst source](threshold.typ)
 
 At what exponent does the star cease to be the unique minimizer among trees on *n* vertices?
 This Lean 4 project determines the second-order term of that threshold.
