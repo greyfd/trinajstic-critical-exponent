@@ -1,0 +1,1 @@
+# trinajstic-critical-exponent
