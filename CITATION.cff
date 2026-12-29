@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+type: software
+message: >-
+  Please cite the released Lean formalization using the metadata below.
+  See the README for the roles of the project initiator and AI models.
+title: "The second-order term for star minimization of the general Trinajstić index"
+authors:
+  - name: "Trinajstić Critical Exponent Project"
+contact:
+  - given-names: Greyson
+    family-names: Dobbels
+    website: "https://github.com/greyfd"
+version: "1.0.0"
+date-released: "2026-12-29"
+commit: "edfb569f31a7c109a3453e93a476b1aa9ec0f261"
+repository-code: "https://github.com/greyfd/trinajstic-critical-exponent"
+url: "https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0"
+license: Apache-2.0
+abstract: >-
+  Let αₙ be the critical exponent for star minimization of the general
+  Trinajstić index on trees with n vertices. This Lean 4 formalization proves
+  that αₙ² − log₂ n tends to log₂ e. Greyson Dobbels initiated the project.
+  OpenAI GPT-6.3 Astra developed the argument and wrote the manuscript.
+  GPT-6.3 Astra and DeepSeek V4.1 Flash 1214 agents wrote the formalization.
+  The manuscript has not undergone human peer review.
+keywords:
+  - graph theory
+  - trees
+  - Trinajstić index
+  - critical exponent
+  - Lean 4
+  - formal verification

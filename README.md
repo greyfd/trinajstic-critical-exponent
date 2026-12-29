@@ -2,8 +2,8 @@
 
 [Five-page proof (PDF)](threshold.pdf) · [Statement from graph distances](Verify.lean) · [Main theorems](StarThreshold.lean) · [Typst source](threshold.typ)
 
-At what exponent does the star cease to be the unique minimizer among trees on *n* vertices?
-This Lean 4 project determines the second-order term of that threshold.
+When does the star cease to be the unique minimizer of the general Trinajstić index among trees on *n* vertices?
+This repository contains a Lean 4 proof of the threshold's second-order term, a research note and scripts to verify the result.
 
 For each unordered pair of distinct vertices, count how many vertices are strictly closer to each endpoint. Ignore ties.
 Let Δ be the absolute difference between those counts. For *p* > 0, the general Trinajstić index sums Δᵖ over all pairs.
@@ -75,6 +75,21 @@ Greyson Dobbels initiated this project and requested a literature search, a solu
 OpenAI GPT-6.3 Astra selected the problem, developed the argument and wrote the manuscript.
 GPT-6.3 Astra and DeepSeek V4.1 Flash 1214 agents wrote the Lean formalization.
 The agents also searched for prior work and reviewed the argument. Their review does not replace independent human review.
+
+The [proof development history](HISTORY.md) traces the first draft, the two Lean reductions, the public release and the subsequent AI review.
+
+## Citation and license
+
+[CITATION.cff](CITATION.cff) cites the released software under the project name and lists Greyson Dobbels as the contact.
+For the original four-page note and its verified Lean sources, cite:
+
+> Trinajstić Critical Exponent Project (2026). *The second-order term for star minimization of the general Trinajstić index*.
+> Lean 4 formalization, [version 1.0.0](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0).
+
+If you use a later draft, include its commit ID so readers can identify the exact text.
+
+The [Apache License 2.0](LICENSE) covers the project's original code, scripts, documentation and manuscript where copyright applies.
+Third-party works and dependencies retain their own licenses.
 
 ## Prior work and scope of the search
 
