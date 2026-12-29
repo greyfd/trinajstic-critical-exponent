@@ -31,7 +31,8 @@ The times below come from local snapshots of the shared workspace. Some drafts w
 - [First proof commit](https://github.com/greyfd/trinajstic-critical-exponent/commit/d61c987a3e812950d2bec443589f441b2246f2a2) includes the Lean library, the note, the integer checks and the automatic axiom audit.
 - [Verification workflow](https://github.com/greyfd/trinajstic-critical-exponent/commit/758df21fb002e1ec611191260e8b7b5af705b936) runs the build, audit and kernel replay on GitHub.
 - [Release v1.0.0](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0) contains the four-page note at [commit `edfb569`](https://github.com/greyfd/trinajstic-critical-exponent/commit/edfb569f31a7c109a3453e93a476b1aa9ec0f261). The [verification run](https://github.com/greyfd/trinajstic-critical-exponent/actions/runs/52576366728) passed.
-- A DeepSeek agent then reviewed the PDF without consulting the Lean proof. The five-page revision expands the pair counts, integral estimate and final bounds. It leaves the theorem and Lean sources unchanged. This was an AI review, not human peer review.
+- A DeepSeek agent then reviewed the PDF without consulting the Lean proof. This was an AI review, not human peer review.
+- [Release v1.0.1](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.1) expands the pair counts, integral estimate and final bounds in a five-page note. It adds citation metadata and the Apache 2.0 license. The theorem and Lean sources are unchanged.
 
 ## Original records
 

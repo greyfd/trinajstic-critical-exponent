@@ -10,11 +10,10 @@ contact:
   - given-names: Greyson
     family-names: Dobbels
     website: "https://github.com/greyfd"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-29"
-commit: "edfb569f31a7c109a3453e93a476b1aa9ec0f261"
 repository-code: "https://github.com/greyfd/trinajstic-critical-exponent"
-url: "https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0"
+url: "https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.1"
 license: Apache-2.0
 abstract: >-
   Let αₙ be the critical exponent for star minimization of the general

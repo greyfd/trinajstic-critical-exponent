@@ -81,12 +81,12 @@ The [proof development history](HISTORY.md) traces the first draft, the two Lean
 ## Citation and license
 
 [CITATION.cff](CITATION.cff) cites the released software under the project name and lists Greyson Dobbels as the contact.
-For the original four-page note and its verified Lean sources, cite:
+For the revised five-page note and its verified Lean sources, cite:
 
 > Trinajstić Critical Exponent Project (2026). *The second-order term for star minimization of the general Trinajstić index*.
-> Lean 4 formalization, [version 1.0.0](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0).
+> Lean 4 formalization, [version 1.0.1](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.1).
 
-If you use a later draft, include its commit ID so readers can identify the exact text.
+For the original four-page note, cite [version 1.0.0](https://github.com/greyfd/trinajstic-critical-exponent/releases/tag/v1.0.0). The Lean proofs are identical in both releases.
 
 The [Apache License 2.0](LICENSE) covers the project's original code, scripts, documentation and manuscript where copyright applies.
 Third-party works and dependencies retain their own licenses.
